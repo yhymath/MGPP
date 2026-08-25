@@ -5,7 +5,7 @@
 Multi Pie: 
 https://www.cs.cmu.edu/afs/cs/project/PIE/MultiPie/Multi-Pie/Home.html 
 http://www.ews.uiuc.edu/~dengcai2/Data/data.html
-http://www.ri.cmu.edu/projects/project 418.html 
+http://www.ri.cmu.edu/projects/project418.html 
 
 COIL20:
 https://www.cs.columbia.edu/CAVE/software/softlib/coil-20.php
