@@ -40,5 +40,7 @@ https://github.com/NExTplusplus/NUS-WIDE
 
 # Comparison Methods
 **DPL-SCSR**: https://github.com/chenzhe207/DPL-SCSR
+
 **TUNED**: https://github.com/JethroJames/TUNED
 
+**RANK**: https://github.com/justsmart/RANK
