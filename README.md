@@ -51,4 +51,4 @@ https://github.com/NExTplusplus/NUS-WIDE
 **RMJSRC**：https://github.com/Huyutao7/RMJSRC
 
 **RANK**: Reliable representation learning for incomplete multi-view missing multi-label classification.(TPAMI 2025)
- [GitHub] https://github.com/justsmart/RANK
+ https://github.com/justsmart/RANK
