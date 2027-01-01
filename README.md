@@ -49,6 +49,9 @@ https://github.com/chenzhe207/DPL-SCSR
 **ERL-MVSC**: Embedding regularizer learning for multi-view semi-supervised classification. (TIP 2021)  
 https://github.com/huangsuj/ERL-MVSC
 
+**MCCD**: Multiview classification with cohesion and diversity. (TCYB 2020)  
+https://github.com/taohong08/Multiview-Classification-With-Cohesion-and-Diversity
+
 **TUNED**: Trusted unified feature-neighborhood dynamics for multi-view classification. (AAAI 2025)  
 https://github.com/JethroJames/TUNED
 
