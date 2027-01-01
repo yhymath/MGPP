@@ -43,4 +43,6 @@ https://github.com/NExTplusplus/NUS-WIDE
 
 **TUNED**: https://github.com/JethroJames/TUNED
 
+**RMJSRC**：https://github.com/Huyutao7/RMJSRC
+
 **RANK**: https://github.com/justsmart/RANK
