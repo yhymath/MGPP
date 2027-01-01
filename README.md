@@ -46,11 +46,14 @@ https://github.com/DrDATAM/Locality-aware-discriminative-subspace-learning
 **DPL-SCSR**: Discriminative Dictionary Pair Learning With Scale-Constrained Structured Representation for Image Classification. (TNNLS 2023)  
 https://github.com/chenzhe207/DPL-SCSR
 
-**ERL-MVSC**: Embedding regularizer learning for multi-view semi-supervised classification. (TIP 2021)  
-https://github.com/huangsuj/ERL-MVSC
+**DNADL**: Robust deep dictionary learning via self-expression neighbor atom enhancement. (ESWA 2025)  
+https://github.com/Nateysqian/NA-DDL
 
 **MCCD**: Multiview classification with cohesion and diversity. (TCYB 2020)  
 https://github.com/taohong08/Multiview-Classification-With-Cohesion-and-Diversity
+
+**ERL-MVSC**: Embedding regularizer learning for multi-view semi-supervised classification. (TIP 2021)  
+https://github.com/huangsuj/ERL-MVSC
 
 **TUNED**: Trusted unified feature-neighborhood dynamics for multi-view classification. (AAAI 2025)  
 https://github.com/JethroJames/TUNED
