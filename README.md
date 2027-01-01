@@ -41,6 +41,8 @@ https://github.com/NExTplusplus/NUS-WIDE
 # Comparison Methods
 **DPL-SCSR**: https://github.com/chenzhe207/DPL-SCSR
 
+**ERL-MVSC**: https://github.com/huangsuj/ERL-MVSC
+
 **TUNED**: https://github.com/JethroJames/TUNED
 
 **RMJSRC**：https://github.com/Huyutao7/RMJSRC
