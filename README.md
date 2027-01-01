@@ -40,15 +40,20 @@ https://github.com/NExTplusplus/NUS-WIDE
 
 # Comparison Methods
 
-**LADSL**: https://github.com/DrDATAM/Locality-aware-discriminative-subspace-learning
+**LADSL**: Locality-aware discriminative subspace learning for image classification. (TIM 2022) 
+https://github.com/DrDATAM/Locality-aware-discriminative-subspace-learning
 
-**DPL-SCSR**: https://github.com/chenzhe207/DPL-SCSR
+**DPL-SCSR**: Discriminative Dictionary Pair Learning With Scale-Constrained Structured Representation for Image Classification. (TNNLS 2023)
+https://github.com/chenzhe207/DPL-SCSR
 
-**ERL-MVSC**: https://github.com/huangsuj/ERL-MVSC
+**ERL-MVSC**: Embedding regularizer learning for multi-view semi-supervised classification. (TIP 2021)
+https://github.com/huangsuj/ERL-MVSC
 
-**TUNED**: https://github.com/JethroJames/TUNED
+**TUNED**: Trusted unified feature-neighborhood dynamics for multi-view classification. (AAAI 2025)
+https://github.com/JethroJames/TUNED
 
-**RMJSRC**：https://github.com/Huyutao7/RMJSRC
+**RMJSRC**：Robust multi-view learning via m-estimator joint sparse representation. (PR 2024)
+https://github.com/Huyutao7/RMJSRC
 
 **RANK**: Reliable representation learning for incomplete multi-view missing multi-label classification.(TPAMI 2025)
  https://github.com/justsmart/RANK
