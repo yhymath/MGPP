@@ -39,6 +39,9 @@ https://github.com/NExTplusplus/NUS-WIDE
 
 
 # Comparison Methods
+
+**LADSL**: https://github.com/DrDATAM/Locality-aware-discriminative-subspace-learning
+
 **DPL-SCSR**: https://github.com/chenzhe207/DPL-SCSR
 
 **ERL-MVSC**: https://github.com/huangsuj/ERL-MVSC
