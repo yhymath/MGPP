@@ -2,25 +2,25 @@
 
 # Datasets
 
-Multi Pie: 
+**Multi Pie**: 
 https://www.cs.cmu.edu/afs/cs/project/PIE/MultiPie/Multi-Pie/Home.html 
 http://www.ews.uiuc.edu/~dengcai2/Data/data.html
 http://www.ri.cmu.edu/projects/project418.html 
 
-COIL20:
+**COIL20**:
 https://www.cs.columbia.edu/CAVE/software/softlib/coil-20.php
 
-COIL100:
+**COIL100**:
 https://www.cs.columbia.edu/CAVE/software/softlib/coil-100.php 
 
-Caltech101:
+**Caltech101**:
 https://data.caltech.edu/records/mzrjq-6wc02 
 
-Handwritten:
+**Handwritten**:
 https://archive.ics.uci.edu/dataset/72/multiple+features
 https://archive.ics.uci.edu/ml/index.phphttps://archive.ics.uci.edu/ml/index.php.
 
-Flickr:
+**Flickr**:
 https://github.com/NExTplusplus/NUS-WIDE
 
 
@@ -36,3 +36,8 @@ https://github.com/NExTplusplus/NUS-WIDE
 | **COIL-100** | 7,200 | 100 | KL (100), Gabor (256), LBP (256) |
 | **Multi-PIE** | 8,160 | 68 | Raw Pixel (4,096), 5 poses |
 | **Caltech 101** | 9,146 | 101 | SIFT (441), LBP (256), CMT (48), GIST (512), HOG (100), CENTRIST (1,302) |
+
+
+# Comparison Methods
+**DPL-SCSR**: https://github.com/chenzhe207/DPL-SCSR
+
