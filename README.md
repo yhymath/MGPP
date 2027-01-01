@@ -22,3 +22,17 @@ https://archive.ics.uci.edu/ml/index.phphttps://archive.ics.uci.edu/ml/index.php
 
 Flickr:
 https://github.com/NExTplusplus/NUS-WIDE
+
+
+# Summary of benchmark datasets
+
+| Dataset | #Samples | #Classes | Features (Dimension) |
+|---|---:|---:|---|
+| **MSRC-v1** | 210 | 7 | SIFT (210), LBP (256), CMT (48), GIST (512), HOG (100), CENTRIST (1,302) |
+| **COIL-20** | 1,440 | 20 | KL (100), Gabor (256), LBP (256) |
+| **Caltech-101-7** | 1,474 | 7 | SIFT (441), LBP (256), CMT (48), GIST (512), HOG (100), CENTRIST (1,302) |
+| **Handwritten** | 2,000 | 10 | FOU (76), PIX (240), FAC (216), ZER (47) |
+| **Flickr** | 3,411 | 13 | Color moments (225), SIFT (500), Color hist (64), Edge hist (73), Correlogram (144), Wavelet (128) |
+| **COIL-100** | 7,200 | 100 | KL (100), Gabor (256), LBP (256) |
+| **Multi-PIE** | 8,160 | 68 | Raw Pixel (4,096), 5 poses |
+| **Caltech 101** | 9,146 | 101 | SIFT (441), LBP (256), CMT (48), GIST (512), HOG (100), CENTRIST (1,302) |
